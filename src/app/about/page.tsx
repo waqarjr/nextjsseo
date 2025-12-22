@@ -2,7 +2,7 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Waqar ahmad post management",
+  description: " post management",
 };
 
 export default function AboutPage() {

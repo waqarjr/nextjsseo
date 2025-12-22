@@ -9,6 +9,14 @@ interface BlogPostPageProps {
   params: { postId: string };
 }
 
+// import { cache } from "react";
+// import axios from "axios";
+
+// const getPost = cache(async (postId: string) => {
+//   const { data } = await axios.get(`https://dummyjson.com/posts/${postId}`);
+//   return data;
+// });
+
 export async function generateStaticParams() {
   const response = await fetch("https://dummyjson.com/posts");
   const { posts }: BlogPostsResponse = await response.json();

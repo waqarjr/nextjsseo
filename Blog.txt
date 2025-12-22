@@ -1,0 +1,46 @@
+export const metaData : MetaData = {
+    title :{
+       default : "my awesome blog ", 
+       template : "%s  - my awesome blog",
+       absolute: "About us ",
+    }
+    
+    const response = await fetch(`https://dummyjson.com/posts/${postId}`);
+        const post: BlogPost = await response.json();
+
+        return {
+            title: post.title,
+            description: post.body,
+            // openGraph: {
+            //   images: [
+            //     {
+            //       url: post.imageUrl
+            //     }
+            //   ]
+            // }
+        };
+    }
+
+    description : "Come and read my article ! ",
+
+}
+
+In Next.js, an Open Graph (OG) image (often mistakenly called “open craft image”) is an image used for SEO 
+and social media previews when your page is shared on platforms like Facebook, LinkedIn, WhatsApp, Twitter (X), etc.
+
+What is an Open Graph (OG) Image?
+
+An OG image is defined using Open Graph meta tags.
+It controls what image appears when someone shares your link.
+
+Example preview when sharing:
+
+Image
+
+Title
+
+Description
+
+Website name
+
+📌 Without an OG image → platforms auto-pick random images or show nothing.
